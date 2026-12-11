@@ -23,11 +23,6 @@ This project aims to faithfully recreate the fast-paced combat, character movese
 * [Blender 4.x](https://blender.org) (to open and edit the `.blend` character models)
 * [Godot Engine 4.x](https://godotengine.org) (Standard Edition — *will be required once game implementation begins*)
 
-### Current Setup
-1. **Clone or download** this repository to your computer.
-2. Navigate to the `assets/models/` *(or whatever folder name you choose)* directory.
-3. Open the `.blend` files in **Blender** to view the character models, rigs, and animations.
-
 *(Note: The playable Godot project is not uploaded yet—development is starting with 3D character modeling and animations.)*
 
 ## License & Intellectual Property Disclaimer
