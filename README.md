@@ -18,10 +18,16 @@ This project aims to faithfully recreate the fast-paced combat, character movese
 * [ ] Local multiplayer / AI opponents
 
 ## Getting Started
-1. Clone this repository to your local machine.
-2. Open the **Godot 4** Project Manager and click **Import**.
-3. Navigate to the cloned folder and select the `project.godot` file.
-4. Press **F5** (or click the Play button) to run the current build.
+
+### Prerequisites
+* [Godot Engine 4.x](https://godotengine.org) (Standard Edition — GDScript)
+* [Blender 4.x](https://blender.org) *(optional, only needed if you want to edit the `.blend` source files)*
+
+### Running the Project
+1. **Clone or download** this repository to your computer.
+2. Open the **Godot Project Manager** and click **Import**.
+3. Browse to the cloned folder, select `project.godot`, and click **Import & Edit**.
+4. Press **F5** (or click the **Play** button in the top-right corner) to run the game.
 
 ## License & Intellectual Property Disclaimer
 * **Source Code & Custom Assets:** All original code, scripts, 3D models, and animations created for this repository are licensed under the **MIT License**. See the `LICENSE` file for details.
