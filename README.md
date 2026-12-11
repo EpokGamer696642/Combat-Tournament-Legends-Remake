@@ -20,14 +20,15 @@ This project aims to faithfully recreate the fast-paced combat, character movese
 ## Getting Started
 
 ### Prerequisites
-* [Godot Engine 4.x](https://godotengine.org) (Standard Edition — GDScript)
-* [Blender 4.x](https://blender.org) *(optional, only needed if you want to edit the `.blend` source files)*
+* [Blender 4.x](https://blender.org) (to open and edit the `.blend` character models)
+* [Godot Engine 4.x](https://godotengine.org) (Standard Edition — *will be required once game implementation begins*)
 
-### Running the Project
+### Current Setup
 1. **Clone or download** this repository to your computer.
-2. Open the **Godot Project Manager** and click **Import**.
-3. Browse to the cloned folder, select `project.godot`, and click **Import & Edit**.
-4. Press **F5** (or click the **Play** button in the top-right corner) to run the game.
+2. Navigate to the `assets/models/` *(or whatever folder name you choose)* directory.
+3. Open the `.blend` files in **Blender** to view the character models, rigs, and animations.
+
+*(Note: The playable Godot project is not uploaded yet—development is starting with 3D character modeling and animations.)*
 
 ## License & Intellectual Property Disclaimer
 * **Source Code & Custom Assets:** All original code, scripts, 3D models, and animations created for this repository are licensed under the **MIT License**. See the `LICENSE` file for details.
